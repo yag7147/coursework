@@ -50,12 +50,13 @@ wait_for_network() {
 
 git_rc=0
 moodle_rc=0
+github_rc=0
 
 echo "=== Sync started: $(date -Is) ==="
 
 # 1. PROPRA_DS GitLab repo (decoupled from Moodle)
 if [ -d "$PROPRA_REPO/.git" ]; then
-    echo "[1/2] Pulling PROPRA_DS GitLab repo..."
+    echo "[1/3] Pulling PROPRA_DS GitLab repo..."
     if timeout 60s git -C "$PROPRA_REPO" pull --ff-only; then
         git_rc=0
     else
@@ -63,7 +64,7 @@ if [ -d "$PROPRA_REPO/.git" ]; then
         echo "WARNING: PROPRA_DS git pull failed (exit $git_rc). Check for local edits or network issues."
     fi
 else
-    echo "[1/2] Skipping PROPRA_DS repo (not found at $PROPRA_REPO)."
+    echo "[1/3] Skipping PROPRA_DS repo (not found at $PROPRA_REPO)."
 fi
 
 # 2. Recover stale moodle-dl lock if no moodle-dl process is running
@@ -73,7 +74,7 @@ if [ -f "$MOODLE_LOCK" ] && ! pgrep -f "moodle-dl.*maintenance/moodle-dl" >/dev/
 fi
 
 # 3. Wait briefly for network/moodle.thi.de reachability (handles wake-from-sleep race)
-echo "[2/2] Checking moodle.thi.de reachability..."
+echo "[2/3] Checking moodle.thi.de reachability..."
 if wait_for_network; then
     echo "Running moodle-dl (-mpd 1 -mpac 2 -iye)..."
     if timeout 12m "$MOODLE_DL" -p "$MOODLE_CFG" -mpd 1 -mpac 2 -iye; then
@@ -90,13 +91,52 @@ else
     echo "WARNING: moodle.thi.de unreachable after 60s (offline, VPN, or rate-limit cooldown)."
 fi
 
-echo "=== Sync finished: $(date -Is) (git=$git_rc, moodle=$moodle_rc) ==="
+# 4. Commit and push workspace changes to GitHub
+echo "[3/3] Syncing workspace to GitHub..."
+if [ -d "$BASE/.git" ]; then
+    export GIT_SSH_COMMAND="ssh -i /home/yannick/.ssh/id_ed25519 -o BatchMode=yes -o StrictHostKeyChecking=accept-new"
+    git -C "$BASE" add -A
+    if ! git -C "$BASE" diff --cached --quiet; then
+        if git -C "$BASE" commit -m "Auto-sync: $(date -Is)"; then
+            echo "Committed updated coursework files."
+        else
+            github_rc=$?
+            echo "WARNING: GitHub auto-commit failed (exit $github_rc)."
+        fi
+    else
+        echo "No local workspace changes to commit."
+    fi
 
-if [ "$git_rc" -eq 0 ] && [ "$moodle_rc" -eq 0 ]; then
-    printf 'OK %s (git=0 moodle=0)\n' "$(date -Is)" > "$STATUS_FILE"
+    if [ "$github_rc" -eq 0 ]; then
+        if timeout 2m git -C "$BASE" pull --rebase origin main; then
+            ahead="$(git -C "$BASE" rev-list --count origin/main..HEAD 2>/dev/null || echo 1)"
+            if [ "$ahead" -gt 0 ]; then
+                if timeout 5m git -C "$BASE" push origin main; then
+                    echo "Pushed $ahead commit(s) to GitHub."
+                else
+                    github_rc=$?
+                    echo "WARNING: GitHub push failed (exit $github_rc)."
+                fi
+            else
+                echo "GitHub already up to date."
+            fi
+        else
+            github_rc=$?
+            git -C "$BASE" rebase --abort >/dev/null 2>&1 || true
+            echo "WARNING: GitHub pull --rebase failed (exit $github_rc); aborted rebase."
+        fi
+    fi
+else
+    echo "Skipping GitHub sync (no git repo at $BASE)."
+fi
+
+echo "=== Sync finished: $(date -Is) (git=$git_rc, moodle=$moodle_rc, github=$github_rc) ==="
+
+if [ "$git_rc" -eq 0 ] && [ "$moodle_rc" -eq 0 ] && [ "$github_rc" -eq 0 ]; then
+    printf 'OK %s (git=0 moodle=0 github=0)\n' "$(date -Is)" > "$STATUS_FILE"
     exit 0
 else
-    printf 'FAILED %s (git=%s moodle=%s)\n' "$(date -Is)" "$git_rc" "$moodle_rc" > "$STATUS_FILE"
-    notify_fail "Sync failed (git=$git_rc, moodle=$moodle_rc). Check maintenance/sync.log."
+    printf 'FAILED %s (git=%s moodle=%s github=%s)\n' "$(date -Is)" "$git_rc" "$moodle_rc" "$github_rc" > "$STATUS_FILE"
+    notify_fail "Sync failed (git=$git_rc, moodle=$moodle_rc, github=$github_rc). Check maintenance/sync.log."
     exit 1
 fi

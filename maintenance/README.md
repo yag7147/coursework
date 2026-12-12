@@ -6,7 +6,7 @@ All workspace automation lives in `/home/yannick/Coursework/maintenance/`, stric
 - `.venv/` — isolated Python environment for `moodle-dl`
 - `moodle-dl/config.json` (`0600`) — Moodle settings, course ID mappings, and Mobile API token (**never share or commit**)
 - `moodle-dl/moodle_state.db` (`0600`) — tracks already-downloaded files so syncs are incremental
-- `sync.sh` — pulls `PROPRA_DS` GitLab repo and runs `moodle-dl` with atomic locking (`flock`), network-wait, timeouts, log rotation, and desktop failure alerts
+- `sync.sh` — pulls `PROPRA_DS` GitLab repo, runs `moodle-dl`, and auto-commits & pushes changes to GitHub with atomic locking (`flock`), network-wait, timeouts, log rotation, and desktop failure alerts
 - `systemd/` — user `systemd` unit files symlinked into `~/.config/systemd/user/`
 - `sync.log` — rolling log (auto-trimmed to last 1,000 lines)
 - `last-sync.status` — 1-line summary of the most recent run (`OK` or `FAILED`)
