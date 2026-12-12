@@ -1,0 +1,1 @@
+![](https://moodle.thi.de/pluginfile.php/970276/mod_label/intro/%7B14325578-D8A1-4E98-A4E3-46FCF9E72E58%7D.png)

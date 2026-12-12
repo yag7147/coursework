@@ -1,0 +1,1 @@
+Könnten sie die Lösung mit Weg 2 bitte nochmal etwas deutlicher machen

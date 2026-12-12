@@ -1,0 +1,7 @@
+[Unit]
+Description=Sync THI Moodle course materials and PROPRA_DS Git repo
+
+[Service]
+Type=oneshot
+TimeoutStartSec=15m
+ExecStart=/home/yannick/Coursework/maintenance/sync.sh

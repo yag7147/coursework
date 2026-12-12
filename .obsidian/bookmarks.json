@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1796799400000,
+      "path": "study/Dashboard.md",
+      "title": "Home Dashboard"
+    },
+    {
+      "type": "file",
+      "ctime": 1796799400000,
+      "path": "study/DEADLINES.md",
+      "title": "Deadlines & Exams"
+    },
+    {
+      "type": "file",
+      "ctime": 1796799400000,
+      "path": "study/CURRICULUM.md",
+      "title": "Full Curriculum (Sem 1–7)"
+    },
+    {
+      "type": "file",
+      "ctime": 1796799400000,
+      "path": "AGENTS.md",
+      "title": "Agent Context & Rules"
+    }
+  ]
+}

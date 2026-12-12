@@ -1,0 +1,20 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "study",
+  "attachmentFolderPath": "study/_attachments",
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "livePreview": true,
+  "defaultViewMode": "source",
+  "strictLineBreaks": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showLineNumber": false,
+  "userIgnoreFilters": [
+    "maintenance/",
+    "originals/later/moodle_misc/",
+    "originals/sem1/PROPRA_DS/praktikum-ds/"
+  ]
+}

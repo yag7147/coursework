@@ -1,0 +1,3 @@
+[submodule "originals/sem1/PROPRA_DS/praktikum-ds"]
+	path = originals/sem1/PROPRA_DS/praktikum-ds
+	url = https://gitlab.com/courses_pub/praktikum-ds.git

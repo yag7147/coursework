@@ -1,0 +1,1 @@
+Bitte Aufgabe 2.1.26 erklären, bzw das Heron-Verfahren genauer erläutern

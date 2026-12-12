@@ -1,0 +1,991 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "Allgemeine Informationen zu JMP/Englische Bücher (z.T. in der Bibliothek verfügbar.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "4a5bcebdaf589efbfe616aae2b5b0d38f524f06eb92efd66253bb7fd3e6da8af",
+      "size": 251,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "English textbook reference",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeine Informationen zu JMP/P. Goos, D. Meintrup： Statistics with JMP： Hypot.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "b94469e91223a669925a00b0890da643103a9baad565d2b31e24a44625ab7da6",
+      "size": 171,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "English textbook reference",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Herzlich Willkommen!.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f3b1524f392f534a9e34f2d9d728f64528824893a0977aa2fd807eaf1333f4e8",
+      "size": 164,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Welcome notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/_Statistik_Lehrendendetails.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "48d427fce5426833bc672c29487a5b6993db3b39ec3852cb8aefeeb6005ee357",
+      "size": 387847,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "extract_pdf.py (4p)",
+      "notes": "Mid-semester course evaluation report; no new deadlines or scope changes",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-02 JMP installieren/[152215] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "18f6442d13975dd5cc6b9d1267bc43a995ede4d7f832c4578adcb169099873d7",
+      "size": 1731,
+      "targets": [
+        "01_jmp_introduction.md",
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "JMP Student Edition install instructions",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-02 JMP installieren/[152216] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "491ff5297b215cddaea957ca4426593ad769091c25f1cdd5a63ca78950f6c08e",
+      "size": 1726,
+      "targets": [
+        "01_jmp_introduction.md",
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Duplicate JMP install announcement",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-04 Link für Vorlesung am Montag 05.10.2026/[152240] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f6eaf11fb426a3c65134dcd485531c686c3b96dcc57b860470fc40d865075485",
+      "size": 2430,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Online lecture link + Huber Mon slot note",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-12 Heute Beginn um 17_00 Uhr/[152574] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f6d449960ea846a305461223a2a4307f2caf31a9128fc24f373597fb5e489f0e",
+      "size": 229,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past time shift notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-22 Link für Vorlesung am 23.10.2026/[153197] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "82fcea5ac2e6925c4f09cac3351e888af08297449787442ff2fce7c2e10f4087",
+      "size": 478,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past online lecture link",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-10-27 Infos für diese Woche/[153411] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "c3e3752e133d6fbf9f3ee7328f61a2a7cbc90f20e3ecdaf231e04a852b1edf6c",
+      "size": 1372,
+      "targets": [
+        "03_summary_statistics.md",
+        "07_t_tests.md",
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "direct_read",
+      "notes": "Poster 3 classic study designs + blatt03/04 reminder",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-02 Vorlesungsbeginn heute um 14_55 !/[153683] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "9c3f5b873afb1a2ddae953eee1c5844ed57a433bedbfafdd06b77180680b683d",
+      "size": 275,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past room/time notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-09 K111/[154053] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "2c943214572656d0c14c0be1f98c58a9aa7c2766654e2787b127fbb47e8f9465",
+      "size": 103,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past room notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-15 Vorlesung am 16.11. wird vorgezogen/[154404] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "b01e9e10640c781023d0d6988e900555d83144dd3dd1b5268d141125c041cd7f",
+      "size": 274,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past time notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-16 heute： 14.00 Uhr im K011/[154435] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "479bf7cd57bcbf5b1a7f0c428b7e2b34332807e2736f34af7eac7a6494eb1465",
+      "size": 129,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past room/time notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-17 Evaluation/[154527] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "5b842be28a9b32663d141299c2e5e901894658ed12cc3792082b4e1b890c8a13",
+      "size": 309,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Course evaluation QR notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-18 Informationen für die nächsten zwei Wochen/[154624] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "c0a2b3b96acf4df210b4beca654e249b09d094b792c6321ad1ecac1c0834714b",
+      "size": 1209,
+      "targets": [
+        "overview.md",
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "direct_read",
+      "notes": "Schedule + Vernissage reference (already in DEADLINES.md)",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-27 Vorlesung am Montag, 30. November wird vorgezogen/[155109] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "21de40b7a27ec51069b6c509510c6f00ad8bede3dcd8dda3c94856967561c6a4",
+      "size": 281,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past time notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-11-30 heute 14_00 Uhr im K110/[155207] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f5f4c507d915a7628189737d9c41cb96fc8dece1ed1e720177af68938254b8bf",
+      "size": 117,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past room/time notice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 1： JMP kennenlernen/JMP lernen - Videos und One-Page Guides.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "75c5461fb07529dbeac0d3cd7d50de7b8024a4ed5ef02736127eaa6aa7c3fa00",
+      "size": 162,
+      "targets": [
+        "01_jmp_introduction.md"
+      ],
+      "method": "direct_read",
+      "notes": "Official JMP Learning Library URL",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 1： JMP kennenlernen/StaPra_Blatt01.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "5ce4a6027e330f3b12044b60438675ee980f1223890c3d0e7f62b8799812d7d7",
+      "size": 51762,
+      "targets": [
+        "01_jmp_introduction.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (1p)",
+      "notes": "Fitness.jmp lab sheet mapped to Exercise Roadmap",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/FENSTER.docx": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "8f76a4be3663c6270c9959b97477192842a59b4a31ac26a5fe7b2755f6ca9846",
+      "size": 15971,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md"
+      ],
+      "method": "python_docx_xml",
+      "notes": "Group exercise on prospective cohort studies vs RCT & confounding",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt01.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "9495283836f228fc72056efd18db5a2eda3345e9d717d4fafc653dc7e18f6d9e",
+      "size": 187033,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md"
+      ],
+      "method": "extract_pdf.py (4p)",
+      "notes": "Theory sheet on Sec 1.2-1.3",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt02.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f9385e5049d757acff81963d7d35ce0c6c92bdba6f175577bd4c87b33865ca67",
+      "size": 224408,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (2p)",
+      "notes": "JMP cleaning & sampling sheet on Sec 1.2-1.4",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt03.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "c342ea4111e1ed5907832dc38d0d3e3403f49bd06b170ede8684204114eb4134",
+      "size": 214243,
+      "targets": [
+        "03_summary_statistics.md"
+      ],
+      "method": "extract_pdf.py (3p)",
+      "notes": "Hand calculation sheet for Kap 2",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt04.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "89684931501721f1deadb1fc1fa6dac1c86a0708875c104b97026f3f00551a52",
+      "size": 246641,
+      "targets": [
+        "03_summary_statistics.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (2p)",
+      "notes": "JMP summary statistics sheet for Kap 2",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 5： Normalverteilung und Konfidenzintervalle/Statistik Normalverteilung und Fehlerbalken (Kap. 4).pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "3dedfb637d12f89d48be3b18d4a31563b4a08eaf6e55df040fe69593eab5339a",
+      "size": 2072564,
+      "targets": [
+        "05_normal_distribution_clt_and_confidence_intervals.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (16p) + pdftoppm visual check (pp. 11, 12, 15)",
+      "notes": "Full Kap 4 lecture slides",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 5： Normalverteilung und Konfidenzintervalle/blatt05.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "134243e2728e15eb3dc21730470190cc3d0db449e7714753054121d220e38cbb",
+      "size": 218802,
+      "targets": [
+        "04_graphical_representations_and_correlation.md",
+        "05_normal_distribution_clt_and_confidence_intervals.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (1p)",
+      "notes": "Normal/CLT/CI + correlation tasks",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 6： Hypothesentests/Statistik Grundlagen der Hypothesentests (Kap. 5).pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "ef8fb14a57d4a27c41d76f810aba735d84f659276098d39d9d19b5ac2f6ad50d",
+      "size": 1215493,
+      "targets": [
+        "06_hypothesis_testing_foundations.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (14p) + pdftoppm visual check (pp. 7, 8)",
+      "notes": "Full Kap 5 lecture slides",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 6： Hypothesentests/blatt06.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "bc7e1f66bc18aab5f96a9841765e322cf25a08be06d9e27197f173b9815af034",
+      "size": 237149,
+      "targets": [
+        "06_hypothesis_testing_foundations.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (1p)",
+      "notes": "z-test hand & JMP sheet",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 7： t-Tests/blatt07.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "299ee96bf35f89e1a59840ae9eadadb49103677461d6d9d5780dfcf36e1b18b9",
+      "size": 252097,
+      "targets": [
+        "07_t_tests.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (2p) + pdftoppm visual check (p. 1)",
+      "notes": "1-sample, paired & independent t-tests",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 8： Statistische Studien/Statistik Aufbau statistischer Studien.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "3c0cbba76676aab29e7eddaa323c00ea356071ff4c937fbb160b7a5f24ea70f4",
+      "size": 1218491,
+      "targets": [
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "extract_pdf.py (12p) + pdftoppm visual check (pp. 7, 12)",
+      "notes": "IMRaD, Music case study, 6 typical errors",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 8： Statistische Studien/FallstudieRaucher.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "0eb82a59b2811c6d661b3c9168057ceccf47b8068c60e7b97a21f9dc3a8cad7b",
+      "size": 258098,
+      "targets": [
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "extract_pdf.py (2p) + pdftoppm visual check (p. 2 scan/images)",
+      "notes": "Student case study analyzed for methodological flaws",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 8： Statistische Studien/Streaming.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "2f0a258ba12c8e9f71f99f05882c0a16349aeac60a3f03cb9217cab7d912db23",
+      "size": 82830,
+      "targets": [
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "extract_pdf.py (2p) + pdftoppm visual check (p. 1 math font fix)",
+      "notes": "Student case study analyzed for one-sided test backfire & flaws",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 9： Tests für Anteile und Standardabweichungen/WorldTradeCenter.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "69509514059bafcfdd718b3f2a3fc1c6bc3b74f142f1a75b3b3b5936f236b26e",
+      "size": 86877,
+      "targets": [
+        "09_proportion_and_variance_tests.md"
+      ],
+      "method": "extract_pdf.py (3p)",
+      "notes": "JAMA 2003 cohort study on WTC exposure & IUGR",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 9： Tests für Anteile und Standardabweichungen/blatt08.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "bc09659ccab4f4a1de7f60cf3a4bddeadb74fe8fe59404474cba938a426b2d25",
+      "size": 148400,
+      "targets": [
+        "09_proportion_and_variance_tests.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (2p) + pdftoppm visual check (p. 1)",
+      "notes": "1/2-sample proportion & variance/SD tests",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeine Informationen zu JMP/BuchNeuauflage.pdf": {
+      "tier": "tier3",
+      "status": "lookup_only",
+      "sha256": "2481e50db9d63b6d3d2f045e420b22ad84e3d475bd020a0187e6a14035b35bc4",
+      "size": 12519413,
+      "targets": [
+        "01_jmp_introduction.md",
+        "02_foundations_scales_and_data_collection.md",
+        "03_summary_statistics.md",
+        "04_graphical_representations_and_correlation.md",
+        "07_t_tests.md",
+        "09_proportion_and_variance_tests.md"
+      ],
+      "method": "targeted_lookup_only (TOC + Sec 1.1-1.4, Kap 2-3, Sec 6.1.1-6.1.3, 6.2.2-6.2.5)",
+      "notes": "330p textbook; NOT bulk-condensed; queried strictly for referenced formulas/definitions/JMP paths",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeine Informationen zu JMP/BuchMeintrupData.zip": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "d646f22da534543ad2149fcb79c48ddb34a8259b2824236e4fe6b516e133b6bc",
+      "size": 13274171,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "Textbook companion datasets archive",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/Forum intro.md": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "acf5dc1cd2fa129bf3dfc7b02bd49d7bc35dc1807032102dcbb3d187d1649575",
+      "size": 30,
+      "targets": [],
+      "method": "indexed_stub",
+      "notes": "Empty forum header",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 1： JMP kennenlernen/Fitness.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "b6c2985ebeabc79364603d34a947849bbdc165f430b99b8e4bac8755bc716543",
+      "size": 9922,
+      "targets": [
+        "01_jmp_introduction.md",
+        "04_graphical_representations_and_correlation.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "StaPra_Blatt01 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 1： JMP kennenlernen/IntroJMP_THI_Oct26.jrn": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f668d6aa3fb7f8f662ff1a0495458541ab55bc1582d94c5222ee8180f2b9f23b",
+      "size": 123225,
+      "targets": [
+        "01_jmp_introduction.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "jrn_text_extract",
+      "notes": "Reclassified from skip to tier1 during /verify --fix: Week 1 JMP 19 lecture journal (5 core concepts, shortcuts, Neurodermitis/AdverseReactions tasks)",
+      "updated_at": "2026-12-12T09:11:32+01:00"
+    },
+    "Woche 1： JMP kennenlernen/NeurodermitisDataExcel.xlsx": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "2d742895bb9a1f05f3b04876bdedc8f217feda98437f7c5cae788f8d3e7540e2",
+      "size": 13594,
+      "targets": [
+        "01_jmp_introduction.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "Week 1 Excel import dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/EurostatTable.xls": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "3dbcb3016f885481c3cc0e522c42b1f55641bb32bdb275cdfb22793269e8d6b9",
+      "size": 58880,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "Multi-row header import practice",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/Studierendenumfrage_gross.xlsx": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "0b0849ded4f0c6807160b0a3403c0e8dcc5b7ac0761f178520f1e71bf2399968",
+      "size": 8507,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt02 A3 cleaning dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 2： Abschnitte 1.2, 1.3 und 1.4/Studierendenumfrage_klein.xlsx": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "a061d17cfd7683b47fecb48de06b404a4190f1a1519daea373b2e7db1e9b0fe0",
+      "size": 5609,
+      "targets": [
+        "02_foundations_scales_and_data_collection.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt02 A1 cleaning dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 3： Kapitel 2 Statistische Kennzahlen/Studienalltag.xlsx": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "f9d29b4900b7bcbc3c0a6d3304b9ac8c1ce8d5228868ef1f6358d86fa08ae438",
+      "size": 11047,
+      "targets": [
+        "03_summary_statistics.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt04 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 4： Kapitel 3 Graphische Darstellungen/AL_Europa.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "12ef431b435851c4ca97852c289a960ff4906a1be739656cb8a0d495662616bf",
+      "size": 29003,
+      "targets": [
+        "04_graphical_representations_and_correlation.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "Week 4 European unemployment map dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 6： Hypothesentests/JMP_Tabelle_zu_z-Test.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "1309d2f0da9ffff71ef1853bd90173bb7851524e41196c85d11af39acbcc54d8",
+      "size": 2928,
+      "targets": [
+        "06_hypothesis_testing_foundations.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt06 z-test table",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 7： t-Tests/Braking.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "fa183cb5f4cc73fe1fb7a04ee787f3061c587268e70e5fe4bc266034ff3400c4",
+      "size": 800,
+      "targets": [
+        "07_t_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt07 A3-A4 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 7： t-Tests/Gingko.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "18e7ac90034a1a30bb7f35ccca34aef44d508281231bc6a16fe461af38be5a1a",
+      "size": 1928,
+      "targets": [
+        "07_t_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt07 A7 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 7： t-Tests/Job_satisfaction.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "e3908322e9452694959913a9252ca070d369093d781b4531750da40fbdf80ffe",
+      "size": 598,
+      "targets": [
+        "07_t_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt07 A5 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 7： t-Tests/Running_Heats.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "8593cc507b99195dfb8e689f44046544490b56ec9771c622bdf7ea4d81916bf2",
+      "size": 1298,
+      "targets": [
+        "07_t_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt07 A6 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 8： Statistische Studien/FallstudieRaucher.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "eddc9a105504b44bbf25288f13b83ec34a1d507263eb512ded448982719f7a57",
+      "size": 1593,
+      "targets": [
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "FallstudieRaucher dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 8： Statistische Studien/Streaming.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "07bc15e274eb2860a49e98c9d73cfe426147e2760fcd2672d1f451a560762486",
+      "size": 1826,
+      "targets": [
+        "08_statistical_studies_and_imrad.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "Streaming case study dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Woche 9： Tests für Anteile und Standardabweichungen/Brauerei.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "b9875112f2ad6edfdbd20517e2787662bf9b2ac87ce368748cd32015b2cd82ea",
+      "size": 7650,
+      "targets": [
+        "09_proportion_and_variance_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt08 A6-A9 dataset",
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "Allgemeines/Sie sind in Gruppe 3. Ihre Prüfung： Freitag, 18.12... (Kopie).md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "3768d320cd13589ac4ff98a70eef2ee0f509152c1958b70e315c4d60e19c7e47",
+      "size": 120,
+      "targets": [
+        "overview.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "direct_read",
+      "notes": "Gruppe 3 JMP exam slot: Fri 18.12.2026 13:15 K013 (arrive 10m early); synced to DEADLINES.md",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-12-07 Treffpunkt um 17_00 Uhr/[155576] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "f7373e807807c83cafb07a2770335f70c14996bfde6f70d04298a609f214078c",
+      "size": 134,
+      "targets": [
+        "overview.md"
+      ],
+      "method": "direct_read",
+      "notes": "Past Dec 7 Vernissage meeting point",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Allgemeines/Nachrichten und Ankündigungen/26-12-08 Infos zu Freitag 11.12. und Montag 14.02/[155670] David Meintrup.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "0f8686f068a657e1750c32c3c8d18c931ed06a9fb6884c080e0e980e349f34ab",
+      "size": 1055,
+      "targets": [
+        "overview.md",
+        "10_nonparametric_and_equivalence_tests.md"
+      ],
+      "method": "direct_read",
+      "notes": "Week 10 excluded from JMP practical exam; Mon 14.12. 14:00 Proberunde JMP exam",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Praktische Prüfung JMP Proberunde/Abgabe JMP - Praktische Prüfung/Assignment intro.md": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "9ad00be12acda14dc11b73fa03fd69697551d1d26ec69c7ee19de1e437581154",
+      "size": 99,
+      "targets": [
+        "overview.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "direct_read",
+      "notes": "JMP exam submission naming rule: <Nachname>.jmp",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Woche 10： nicht-parametrische Tests und Äquivalenztests/Nichtparametrische Tests und Äquivalenztests.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "79d0e3258997cdb818425f6cc461af61d6e8d281d5ebafa26f8956746bff8578",
+      "size": 2006620,
+      "targets": [
+        "10_nonparametric_and_equivalence_tests.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (18p) + pdftoppm visual check (pp. 5, 6, 9, 13, 14, 15)",
+      "notes": "Full Week 10 slides (Wilcoxon Signed-Rank, Rank-Sum/MWU, TOST Equivalence)",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Woche 10： nicht-parametrische Tests und Äquivalenztests/blatt09.pdf": {
+      "tier": "tier1",
+      "status": "condensed",
+      "sha256": "7f67339f4193c3759c5e2793d1dc25a9525cea45171743545e775ae352205d54",
+      "size": 157749,
+      "targets": [
+        "10_nonparametric_and_equivalence_tests.md",
+        "jmp_clickpaths.md"
+      ],
+      "method": "extract_pdf.py (2p) + pdftoppm visual check (pp. 1, 2)",
+      "notes": "Week 10 theory + JMP exercise sheet mapped to Exercise Roadmap",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "Woche 10： nicht-parametrische Tests und Äquivalenztests/Studierende.jmp": {
+      "tier": "skip",
+      "status": "indexed",
+      "sha256": "4ceb9cb126169369303e7c9cb75bef32b8f31dda02585726d5fa070a2f055bbf",
+      "size": 22926,
+      "targets": [
+        "10_nonparametric_and_equivalence_tests.md"
+      ],
+      "method": "indexed_dataset",
+      "notes": "blatt09 A4-A6 dataset (237 students)",
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    }
+  },
+  "chapters": {
+    "01_jmp_introduction.md": {
+      "title": "01 — Getting Started with JMP (Woche 1)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 1： JMP kennenlernen/StaPra_Blatt01.pdf",
+        "Woche 1： JMP kennenlernen/JMP lernen - Videos und One-Page Guides.md",
+        "Woche 1： JMP kennenlernen/IntroJMP_THI_Oct26.jrn"
+      ],
+      "updated_at": "2026-12-12T09:11:32+01:00"
+    },
+    "02_foundations_scales_and_data_collection.md": {
+      "title": "02 — Statistical Foundations, Scales & Data Collection (Woche 2)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt01.pdf",
+        "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt02.pdf",
+        "Woche 2： Abschnitte 1.2, 1.3 und 1.4/FENSTER.docx"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "03_summary_statistics.md": {
+      "title": "03 — Summary Statistics: Location, Spread, Quantiles & Shape (Woche 3)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt03.pdf",
+        "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt04.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "04_graphical_representations_and_correlation.md": {
+      "title": "04 — Graphical Representations & Correlation (Woche 4)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 4： Kapitel 3 Graphische Darstellungen/AL_Europa.jmp",
+        "Woche 5： Normalverteilung und Konfidenzintervalle/blatt05.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "05_normal_distribution_clt_and_confidence_intervals.md": {
+      "title": "05 — Normal Distribution, CLT & Confidence Intervals (Woche 5)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 5： Normalverteilung und Konfidenzintervalle/Statistik Normalverteilung und Fehlerbalken (Kap. 4).pdf",
+        "Woche 5： Normalverteilung und Konfidenzintervalle/blatt05.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "06_hypothesis_testing_foundations.md": {
+      "title": "06 — Foundations of Hypothesis Testing (Woche 6)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 6： Hypothesentests/Statistik Grundlagen der Hypothesentests (Kap. 5).pdf",
+        "Woche 6： Hypothesentests/blatt06.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "07_t_tests.md": {
+      "title": "07 — One-Sample, Paired & Independent Two-Sample t-Tests (Woche 7)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 7： t-Tests/blatt07.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "08_statistical_studies_and_imrad.md": {
+      "title": "08 — Structure & Critique of Statistical Studies (Woche 8)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 8： Statistische Studien/Statistik Aufbau statistischer Studien.pdf",
+        "Woche 8： Statistische Studien/FallstudieRaucher.pdf",
+        "Woche 8： Statistische Studien/Streaming.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "09_proportion_and_variance_tests.md": {
+      "title": "09 — Hypothesis Tests for Proportions & Variances (Woche 9)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 9： Tests für Anteile und Standardabweichungen/blatt08.pdf",
+        "Woche 9： Tests für Anteile und Standardabweichungen/WorldTradeCenter.pdf"
+      ],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "overview.md": {
+      "title": "Course Overview & 80/20 Study Hub",
+      "status": "up_to_date",
+      "sources": [
+        "Allgemeines/_Statistik_Lehrendendetails.pdf",
+        "Allgemeines/Sie sind in Gruppe 3. Ihre Prüfung： Freitag, 18.12... (Kopie).md",
+        "Allgemeines/Nachrichten und Ankündigungen/26-12-08 Infos zu Freitag 11.12. und Montag 14.02/[155670] David Meintrup.md",
+        "Praktische Prüfung JMP Proberunde/Abgabe JMP - Praktische Prüfung/Assignment intro.md"
+      ],
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    },
+    "glossary.md": {
+      "title": "Master Fachbegriffe Glossary",
+      "status": "up_to_date",
+      "sources": [],
+      "updated_at": "2026-12-09T08:01:41+01:00"
+    },
+    "jmp_clickpaths.md": {
+      "title": "JMP Exam Click-Paths & Test-Selection Capstone",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 1： JMP kennenlernen/StaPra_Blatt01.pdf",
+        "Woche 1： JMP kennenlernen/IntroJMP_THI_Oct26.jrn",
+        "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt02.pdf",
+        "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt04.pdf",
+        "Woche 5： Normalverteilung und Konfidenzintervalle/blatt05.pdf",
+        "Woche 6： Hypothesentests/blatt06.pdf",
+        "Woche 7： t-Tests/blatt07.pdf",
+        "Woche 9： Tests für Anteile und Standardabweichungen/blatt08.pdf",
+        "Woche 10： nicht-parametrische Tests und Äquivalenztests/blatt09.pdf",
+        "Praktische Prüfung JMP Proberunde/Abgabe JMP - Praktische Prüfung/Assignment intro.md"
+      ],
+      "updated_at": "2026-12-12T09:11:32+01:00"
+    },
+    "10_nonparametric_and_equivalence_tests.md": {
+      "title": "10 — Nonparametric Tests & Equivalence Tests (Woche 10)",
+      "status": "up_to_date",
+      "sources": [
+        "Woche 10： nicht-parametrische Tests und Äquivalenztests/Nichtparametrische Tests und Äquivalenztests.pdf",
+        "Woche 10： nicht-parametrische Tests und Äquivalenztests/blatt09.pdf",
+        "Allgemeines/Nachrichten und Ankündigungen/26-12-08 Infos zu Freitag 11.12. und Montag 14.02/[155670] David Meintrup.md"
+      ],
+      "updated_at": "2026-12-12T09:01:03+01:00"
+    }
+  },
+  "course": "STA_DS",
+  "sem": "sem1",
+  "updated_at": "2026-12-12T09:11:32+01:00",
+  "verification": {
+    "verdict": "PASS",
+    "verified_at": "2026-12-12T09:20:23+01:00",
+    "scope": "full_course",
+    "counts": {
+      "P0": 0,
+      "P1": 0,
+      "P2": 1
+    },
+    "external_checks": 15,
+    "visual_pages": 20,
+    "notes": "Full /verify STA_DS --fix remediation + fresh-eyes 4-agent Layer 2 re-verification PASS (0 P0, 0 P1, 1 minor P2)",
+    "study_sha256": {
+      "01_jmp_introduction.md": "dd6eae39ef896605fc588f102fe8f967199dcd072036057a06304b14d4dae116",
+      "02_foundations_scales_and_data_collection.md": "b9b15598db1c9e69929a6da180b8d1e4bd9897a5e40fb90014aa73e16931279a",
+      "03_summary_statistics.md": "331aaad26de99f1151fa041c9a483595d4fa3e3c3ffc5e8af82b8d514aafea89",
+      "04_graphical_representations_and_correlation.md": "d7185e8703b824bec31096ea16eee2891be68478b1c2e1694ea4345edc02068b",
+      "05_normal_distribution_clt_and_confidence_intervals.md": "5c0b3953a2fd239c1cd1fb7e58a5d14fdb1c460fde30b059b1aa191d093b5775",
+      "06_hypothesis_testing_foundations.md": "0ee3d0098d7269cfc4db52fe39399b27730174be8f31d55e9ab281a0f2c6d4e8",
+      "07_t_tests.md": "f6056be40d051665c3d95df2e5cfab43b3fa52290a8bd362eb3bfb2c3b7751ea",
+      "08_statistical_studies_and_imrad.md": "ad738d3ab0458140e468a34fad525df848c7717e03f662fc3ea7a7903adf5c2a",
+      "09_proportion_and_variance_tests.md": "b69dad7dfb7711905d97bf659884fa6ca19926a84f3dc68db994c25a69d539d6",
+      "10_nonparametric_and_equivalence_tests.md": "62b9fb96c1049b757e7d4994420c6fa5453824f24a9cf0f5a5ce1af6b2c9b6e6",
+      "CONDENSE_LOG.md": "fd38de953fc4cf942e4fa0aef8a8f9e5354d366b792947350599f54953ae007f",
+      "glossary.md": "a67f09ccb3afea04cb7f18efe9e498345e033dd86d7f8256ec41894a084c6366",
+      "jmp_clickpaths.md": "2bbf113b682f633cb2824460c10af9de62c8111f6c0f623e014f3692d994a030",
+      "overview.md": "e2778a23a5c053e97ee95167bd97013db2a5c0bfaba6897b0ef8fa9bd935a6d2"
+    },
+    "originals_sha256": {
+      "Allgemeine Informationen zu JMP/Englische Bücher (z.T. in der Bibliothek verfügbar.md": "4a5bcebdaf589efbfe616aae2b5b0d38f524f06eb92efd66253bb7fd3e6da8af",
+      "Allgemeine Informationen zu JMP/P. Goos, D. Meintrup： Statistics with JMP： Hypot.md": "b94469e91223a669925a00b0890da643103a9baad565d2b31e24a44625ab7da6",
+      "Allgemeines/Herzlich Willkommen!.md": "f3b1524f392f534a9e34f2d9d728f64528824893a0977aa2fd807eaf1333f4e8",
+      "Allgemeines/_Statistik_Lehrendendetails.pdf": "48d427fce5426833bc672c29487a5b6993db3b39ec3852cb8aefeeb6005ee357",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-02 JMP installieren/[152215] David Meintrup.md": "18f6442d13975dd5cc6b9d1267bc43a995ede4d7f832c4578adcb169099873d7",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-02 JMP installieren/[152216] David Meintrup.md": "491ff5297b215cddaea957ca4426593ad769091c25f1cdd5a63ca78950f6c08e",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-04 Link für Vorlesung am Montag 05.10.2026/[152240] David Meintrup.md": "f6eaf11fb426a3c65134dcd485531c686c3b96dcc57b860470fc40d865075485",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-12 Heute Beginn um 17_00 Uhr/[152574] David Meintrup.md": "f6d449960ea846a305461223a2a4307f2caf31a9128fc24f373597fb5e489f0e",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-22 Link für Vorlesung am 23.10.2026/[153197] David Meintrup.md": "82fcea5ac2e6925c4f09cac3351e888af08297449787442ff2fce7c2e10f4087",
+      "Allgemeines/Nachrichten und Ankündigungen/26-10-27 Infos für diese Woche/[153411] David Meintrup.md": "c3e3752e133d6fbf9f3ee7328f61a2a7cbc90f20e3ecdaf231e04a852b1edf6c",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-02 Vorlesungsbeginn heute um 14_55 !/[153683] David Meintrup.md": "9c3f5b873afb1a2ddae953eee1c5844ed57a433bedbfafdd06b77180680b683d",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-09 K111/[154053] David Meintrup.md": "2c943214572656d0c14c0be1f98c58a9aa7c2766654e2787b127fbb47e8f9465",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-15 Vorlesung am 16.11. wird vorgezogen/[154404] David Meintrup.md": "b01e9e10640c781023d0d6988e900555d83144dd3dd1b5268d141125c041cd7f",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-16 heute： 14.00 Uhr im K011/[154435] David Meintrup.md": "479bf7cd57bcbf5b1a7f0c428b7e2b34332807e2736f34af7eac7a6494eb1465",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-17 Evaluation/[154527] David Meintrup.md": "5b842be28a9b32663d141299c2e5e901894658ed12cc3792082b4e1b890c8a13",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-18 Informationen für die nächsten zwei Wochen/[154624] David Meintrup.md": "c0a2b3b96acf4df210b4beca654e249b09d094b792c6321ad1ecac1c0834714b",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-27 Vorlesung am Montag, 30. November wird vorgezogen/[155109] David Meintrup.md": "21de40b7a27ec51069b6c509510c6f00ad8bede3dcd8dda3c94856967561c6a4",
+      "Allgemeines/Nachrichten und Ankündigungen/26-11-30 heute 14_00 Uhr im K110/[155207] David Meintrup.md": "f5f4c507d915a7628189737d9c41cb96fc8dece1ed1e720177af68938254b8bf",
+      "Woche 1： JMP kennenlernen/JMP lernen - Videos und One-Page Guides.md": "75c5461fb07529dbeac0d3cd7d50de7b8024a4ed5ef02736127eaa6aa7c3fa00",
+      "Woche 1： JMP kennenlernen/StaPra_Blatt01.pdf": "5ce4a6027e330f3b12044b60438675ee980f1223890c3d0e7f62b8799812d7d7",
+      "Woche 2： Abschnitte 1.2, 1.3 und 1.4/FENSTER.docx": "8f76a4be3663c6270c9959b97477192842a59b4a31ac26a5fe7b2755f6ca9846",
+      "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt01.pdf": "9495283836f228fc72056efd18db5a2eda3345e9d717d4fafc653dc7e18f6d9e",
+      "Woche 2： Abschnitte 1.2, 1.3 und 1.4/blatt02.pdf": "f9385e5049d757acff81963d7d35ce0c6c92bdba6f175577bd4c87b33865ca67",
+      "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt03.pdf": "c342ea4111e1ed5907832dc38d0d3e3403f49bd06b170ede8684204114eb4134",
+      "Woche 3： Kapitel 2 Statistische Kennzahlen/blatt04.pdf": "89684931501721f1deadb1fc1fa6dac1c86a0708875c104b97026f3f00551a52",
+      "Woche 5： Normalverteilung und Konfidenzintervalle/Statistik Normalverteilung und Fehlerbalken (Kap. 4).pdf": "3dedfb637d12f89d48be3b18d4a31563b4a08eaf6e55df040fe69593eab5339a",
+      "Woche 5： Normalverteilung und Konfidenzintervalle/blatt05.pdf": "134243e2728e15eb3dc21730470190cc3d0db449e7714753054121d220e38cbb",
+      "Woche 6： Hypothesentests/Statistik Grundlagen der Hypothesentests (Kap. 5).pdf": "ef8fb14a57d4a27c41d76f810aba735d84f659276098d39d9d19b5ac2f6ad50d",
+      "Woche 6： Hypothesentests/blatt06.pdf": "bc7e1f66bc18aab5f96a9841765e322cf25a08be06d9e27197f173b9815af034",
+      "Woche 7： t-Tests/blatt07.pdf": "299ee96bf35f89e1a59840ae9eadadb49103677461d6d9d5780dfcf36e1b18b9",
+      "Woche 8： Statistische Studien/Statistik Aufbau statistischer Studien.pdf": "3c0cbba76676aab29e7eddaa323c00ea356071ff4c937fbb160b7a5f24ea70f4",
+      "Woche 8： Statistische Studien/FallstudieRaucher.pdf": "0eb82a59b2811c6d661b3c9168057ceccf47b8068c60e7b97a21f9dc3a8cad7b",
+      "Woche 8： Statistische Studien/Streaming.pdf": "2f0a258ba12c8e9f71f99f05882c0a16349aeac60a3f03cb9217cab7d912db23",
+      "Woche 9： Tests für Anteile und Standardabweichungen/WorldTradeCenter.pdf": "69509514059bafcfdd718b3f2a3fc1c6bc3b74f142f1a75b3b3b5936f236b26e",
+      "Woche 9： Tests für Anteile und Standardabweichungen/blatt08.pdf": "bc09659ccab4f4a1de7f60cf3a4bddeadb74fe8fe59404474cba938a426b2d25",
+      "Woche 1： JMP kennenlernen/IntroJMP_THI_Oct26.jrn": "f668d6aa3fb7f8f662ff1a0495458541ab55bc1582d94c5222ee8180f2b9f23b",
+      "Allgemeines/Sie sind in Gruppe 3. Ihre Prüfung： Freitag, 18.12... (Kopie).md": "3768d320cd13589ac4ff98a70eef2ee0f509152c1958b70e315c4d60e19c7e47",
+      "Allgemeines/Nachrichten und Ankündigungen/26-12-07 Treffpunkt um 17_00 Uhr/[155576] David Meintrup.md": "f7373e807807c83cafb07a2770335f70c14996bfde6f70d04298a609f214078c",
+      "Allgemeines/Nachrichten und Ankündigungen/26-12-08 Infos zu Freitag 11.12. und Montag 14.02/[155670] David Meintrup.md": "0f8686f068a657e1750c32c3c8d18c931ed06a9fb6884c080e0e980e349f34ab",
+      "Praktische Prüfung JMP Proberunde/Abgabe JMP - Praktische Prüfung/Assignment intro.md": "9ad00be12acda14dc11b73fa03fd69697551d1d26ec69c7ee19de1e437581154",
+      "Woche 10： nicht-parametrische Tests und Äquivalenztests/Nichtparametrische Tests und Äquivalenztests.pdf": "79d0e3258997cdb818425f6cc461af61d6e8d281d5ebafa26f8956746bff8578",
+      "Woche 10： nicht-parametrische Tests und Äquivalenztests/blatt09.pdf": "7f67339f4193c3759c5e2793d1dc25a9525cea45171743545e775ae352205d54"
+    },
+    "history": [
+      {
+        "verified_at": "2026-12-12T08:55:46+01:00",
+        "scope": "full_course",
+        "verdict": "FAIL",
+        "p0": 13,
+        "p1": 26,
+        "p2": 10,
+        "external_checks": 14,
+        "visual_pages": 12,
+        "notes": "Initial full 5-layer audit: 5 factual/JMP defects, stale exam rules, 6 newly synced files + IntroJMP.jrn skip, 6 homework leaks, 3 textbook errata, 138 Obsidian lint hits."
+      },
+      {
+        "verified_at": "2026-12-12T09:20:23+01:00",
+        "scope": "full_course",
+        "verdict": "PASS",
+        "p0": 0,
+        "p1": 0,
+        "p2": 1,
+        "external_checks": 15,
+        "visual_pages": 20,
+        "notes": "Full /verify STA_DS --fix remediation + fresh-eyes 4-agent Layer 2 re-verification PASS (0 P0, 0 P1, 1 minor P2)"
+      }
+    ]
+  }
+}

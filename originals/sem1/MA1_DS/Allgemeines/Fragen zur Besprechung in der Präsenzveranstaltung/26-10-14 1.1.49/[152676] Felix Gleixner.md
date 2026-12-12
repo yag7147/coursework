@@ -1,0 +1,1 @@
+Phasoren allgemein bitte kurz erklären.

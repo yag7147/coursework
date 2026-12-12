@@ -1,0 +1,4 @@
+**Leseaufgabe** : Abschnitt 2.2 des Kursbuchs (PDF oder [Online-
+Fassung](https://ulischlickewei.github.io/ds-ma1-buch/sec-reihen.html)). Bitte
+bearbeiten Sie die Leseaufgabe und stellen Sie Ihre Fragen bis Dienstag, 3.
+November, 18 Uhr, im Fragenforum.

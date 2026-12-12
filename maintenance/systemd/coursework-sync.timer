@@ -1,0 +1,10 @@
+[Unit]
+Description=Twice-weekly sync (Mon & Sat 02:30) of THI Moodle course materials and PROPRA_DS Git repo
+
+[Timer]
+OnCalendar=Mon,Sat *-*-* 02:30:00
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
