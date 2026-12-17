@@ -1,12 +1,5 @@
 # Secrets & Moodle sync state (NEVER commit!)
-maintenance/moodle-dl/config.json
-maintenance/moodle-dl/moodle_state.db
-maintenance/moodle-dl/running.lock
-maintenance/moodle-dl/Cookies.txt
-maintenance/sync.lock
-maintenance/last-sync.status
-maintenance/*.log
-maintenance/moodle-dl/*.log
+maintenance/moodle-dl/
 
 # Virtual environments & Python caches
 **/.venv/
@@ -14,6 +7,6 @@ maintenance/moodle-dl/*.log
 **/*.pyc
 **/.ipynb_checkpoints/
 
-# Obsidian local UI state
-.obsidian/workspace*.json
-.obsidian/cache
+# Obsidian (track only minimal app.json)
+.obsidian/*
+!.obsidian/app.json

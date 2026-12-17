@@ -1,7 +1,10 @@
 [Unit]
 Description=Sync THI Moodle course materials, PROPRA_DS Git repo, and push to GitHub
+After=network-online.target
 
 [Service]
 Type=oneshot
+Nice=10
+IOSchedulingClass=idle
 TimeoutStartSec=20m
 ExecStart=/home/yannick/Coursework/maintenance/sync.sh
