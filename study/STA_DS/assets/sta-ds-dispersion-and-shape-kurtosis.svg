@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Card frame -->
+  <rect x="2" y="2" width="756" height="266" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#0f172a">Wölbung (Kurtosis K): Gewicht der Verteilungsränder</text>
+  <text x="24" y="48" font-size="12" fill="#475569">Die Normalverteilung dient als Referenz (K = 0). Die 4. Potenz der z-Scores gewichtet große Abstände besonders stark.</text>
+
+  <!-- Subtle vertical grid at z = 0 -->
+  <line x1="380" y1="72" x2="380" y2="220" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- X-axis -->
+  <line x1="70" y1="220" x2="690" y2="220" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- z-Score ticks (spacing 90px per sigma around x=380) -->
+  <g stroke="#94a3b8" stroke-width="1.2">
+    <line x1="110" y1="220" x2="110" y2="225"/>
+    <line x1="200" y1="220" x2="200" y2="225"/>
+    <line x1="290" y1="220" x2="290" y2="225"/>
+    <line x1="380" y1="220" x2="380" y2="225"/>
+    <line x1="470" y1="220" x2="470" y2="225"/>
+    <line x1="560" y1="220" x2="560" y2="225"/>
+    <line x1="650" y1="220" x2="650" y2="225"/>
+  </g>
+  <g font-size="11" fill="#475569" text-anchor="middle">
+    <text x="110" y="240">−3</text>
+    <text x="200" y="240">−2</text>
+    <text x="290" y="240">−1</text>
+    <text x="380" y="240" font-weight="600" fill="#0f172a">0</text>
+    <text x="470" y="240">+1</text>
+    <text x="560" y="240">+2</text>
+    <text x="650" y="240">+3</text>
+    <text x="380" y="256" font-size="11.5" fill="#334155">z-Score (Abstand vom Mittelwert in Standardabweichungen)</text>
+  </g>
+
+  <!-- Highlight tail zones (|z| > 2) -->
+  <rect x="70" y="200" width="130" height="20" fill="#dc2626" fill-opacity="0.06" rx="3"/>
+  <rect x="560" y="200" width="130" height="20" fill="#dc2626" fill-opacity="0.06" rx="3"/>
+
+  <!-- Curve 1: Light tails (K < 0, blue) - broader flat top, thin short tails -->
+  <path d="M 185 220 C 215 219, 232 162, 285 154 C 330 147, 430 147, 475 154 C 528 162, 545 219, 575 220" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+
+  <!-- Curve 2: Normal reference (K = 0, slate dashed) -->
+  <path d="M 120 220 C 210 219, 255 190, 295 148 C 330 112, 355 106, 380 106 C 405 106, 430 112, 465 148 C 505 190, 550 219, 640 220" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6,4"/>
+
+  <!-- Curve 3: Heavy tails (K > 0, red) - sharper center, visibly thicker/higher tails -->
+  <path d="M 75 215 C 145 212, 225 204, 280 175 C 325 151, 354 80, 380 80 C 406 80, 435 151, 480 175 C 535 204, 615 212, 685 215" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+
+  <!-- Direct spatial labels (zero detached legend) -->
+  <!-- Heavy tails label (top right) -->
+  <line x1="402" y1="95" x2="452" y2="85" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="458" y="85" font-size="12" font-weight="600" fill="#dc2626">K &gt; 0: Schwere Ränder (heavy tails)</text>
+  <text x="458" y="100" font-size="11" fill="#475569">Große Abweichungen / Ausreißer häufiger</text>
+
+  <!-- Right tail pointer -->
+  <line x1="600" y1="208" x2="600" y2="178" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="600" cy="208" r="2.8" fill="#dc2626"/>
+  <text x="600" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#dc2626">Mehr Masse</text>
+  <text x="600" y="173" text-anchor="middle" font-size="11" fill="#dc2626">in den Tails (|z| &gt; 2)</text>
+
+  <!-- Normal reference label (upper left) -->
+  <line x1="322" y1="122" x2="262" y2="102" stroke="#64748b" stroke-width="1.2"/>
+  <text x="256" y="100" text-anchor="end" font-size="12" font-weight="600" fill="#475569">K = 0: Normalverteilung</text>
+  <text x="256" y="115" text-anchor="end" font-size="11" fill="#64748b">Referenz für Randstärke</text>
+
+  <!-- Light tails label (mid left) -->
+  <line x1="255" y1="162" x2="205" y2="156" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="199" y="154" text-anchor="end" font-size="12" font-weight="600" fill="#2563eb">K &lt; 0: Leichte Ränder</text>
+  <text x="199" y="169" text-anchor="end" font-size="11" fill="#475569">Flacher, dünne Tails (z. B. Drift)</text>
+</svg>

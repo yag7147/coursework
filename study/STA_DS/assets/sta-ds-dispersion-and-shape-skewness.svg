@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="2" y="2" width="756" height="276" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#0f172a">Schiefe unimodaler Verteilungen und Reihenfolge der Lagemaße</text>
+  <text x="24" y="48" font-size="12" fill="#475569">Der lange Auslauf (Tail) zieht das arithmetische Mittel stärker in seine Richtung als Median und Modus.</text>
+
+  <!-- Subtle panel dividers -->
+  <line x1="257" y1="66" x2="257" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="503" y1="66" x2="503" y2="262" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- ==================== PANEL 1: LINKSSCHIEF ==================== -->
+  <text x="134" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Linksschief (rechtssteil)</text>
+  <text x="134" y="94" text-anchor="middle" font-size="11.5" fill="#475569">S<tspan dy="3" font-size="8.5">F</tspan><tspan dy="-3"> &lt; 0  ·  S</tspan><tspan dy="3" font-size="8.5">P</tspan><tspan dy="-3"> &lt; 0</tspan></text>
+
+  <!-- Baseline -->
+  <line x1="28" y1="205" x2="240" y2="205" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Left-skewed density fill + stroke -->
+  <path d="M 34 205 C 72 204, 110 198, 138 178 C 160 162, 178 112, 196 112 C 212 112, 222 162, 234 205 Z" fill="#2563eb" fill-opacity="0.10"/>
+  <path d="M 34 205 C 72 204, 110 198, 138 178 C 160 162, 178 112, 196 112 C 212 112, 222 162, 234 205" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Markers: Mean (138), Median (168), Mode (196) -->
+  <line x1="138" y1="178" x2="138" y2="205" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="138" cy="178" r="3" fill="#dc2626"/>
+  <text x="138" y="222" text-anchor="middle" font-size="11.5" font-weight="600" fill="#dc2626">x̄</text>
+
+  <line x1="168" y1="140" x2="168" y2="205" stroke="#d97706" stroke-width="2" stroke-dasharray="3,2"/>
+  <circle cx="168" cy="140" r="3" fill="#d97706"/>
+  <text x="168" y="222" text-anchor="middle" font-size="11" font-weight="600" fill="#d97706">Med</text>
+
+  <line x1="196" y1="112" x2="196" y2="205" stroke="#2563eb" stroke-width="2" stroke-dasharray="2,2"/>
+  <circle cx="196" cy="112" r="3" fill="#2563eb"/>
+  <text x="196" y="222" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">Mod</text>
+
+  <!-- Tail arrow -->
+  <line x1="104" y1="158" x2="48" y2="158" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-slate)"/>
+  <text x="76" y="150" text-anchor="middle" font-size="11" fill="#475569">Langer Tail</text>
+
+  <!-- Summary order -->
+  <text x="134" y="252" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">x̄ &lt; Median &lt; Modus</text>
+
+  <!-- ==================== PANEL 2: SYMMETRISCH ==================== -->
+  <text x="380" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Symmetrisch</text>
+  <text x="380" y="94" text-anchor="middle" font-size="11.5" fill="#475569">S<tspan dy="3" font-size="8.5">F</tspan><tspan dy="-3"> ≈ 0  ·  S</tspan><tspan dy="3" font-size="8.5">P</tspan><tspan dy="-3"> ≈ 0</tspan></text>
+
+  <!-- Baseline -->
+  <line x1="274" y1="205" x2="486" y2="205" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Symmetric bell curve -->
+  <path d="M 284 205 C 318 204, 344 112, 380 112 C 416 112, 442 204, 476 205 Z" fill="#059669" fill-opacity="0.10"/>
+  <path d="M 284 205 C 318 204, 344 112, 380 112 C 416 112, 442 204, 476 205" fill="none" stroke="#059669" stroke-width="2.2"/>
+
+  <!-- Center marker -->
+  <line x1="380" y1="112" x2="380" y2="205" stroke="#059669" stroke-width="2"/>
+  <circle cx="380" cy="112" r="3" fill="#059669"/>
+  <text x="380" y="222" text-anchor="middle" font-size="11.5" font-weight="600" fill="#059669">x̄ ≈ Med ≈ Mod</text>
+
+  <!-- Summary order -->
+  <text x="380" y="252" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">x̄ ≈ Median ≈ Modus</text>
+
+  <!-- ==================== PANEL 3: RECHTSSCHIEF ==================== -->
+  <text x="626" y="78" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Rechtsschief (linkssteil)</text>
+  <text x="626" y="94" text-anchor="middle" font-size="11.5" fill="#475569">S<tspan dy="3" font-size="8.5">F</tspan><tspan dy="-3"> &gt; 0  ·  S</tspan><tspan dy="3" font-size="8.5">P</tspan><tspan dy="-3"> &gt; 0</tspan></text>
+
+  <!-- Baseline -->
+  <line x1="520" y1="205" x2="732" y2="205" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Right-skewed density fill + stroke -->
+  <path d="M 526 205 C 538 162, 548 112, 564 112 C 582 112, 600 162, 622 178 C 650 198, 688 204, 726 205 Z" fill="#2563eb" fill-opacity="0.10"/>
+  <path d="M 526 205 C 538 162, 548 112, 564 112 C 582 112, 600 162, 622 178 C 650 198, 688 204, 726 205" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Markers: Mode (564), Median (592), Mean (622) -->
+  <line x1="564" y1="112" x2="564" y2="205" stroke="#2563eb" stroke-width="2" stroke-dasharray="2,2"/>
+  <circle cx="564" cy="112" r="3" fill="#2563eb"/>
+  <text x="564" y="222" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">Mod</text>
+
+  <line x1="592" y1="140" x2="592" y2="205" stroke="#d97706" stroke-width="2" stroke-dasharray="3,2"/>
+  <circle cx="592" cy="140" r="3" fill="#d97706"/>
+  <text x="592" y="222" text-anchor="middle" font-size="11" font-weight="600" fill="#d97706">Med</text>
+
+  <line x1="622" y1="178" x2="622" y2="205" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="622" cy="178" r="3" fill="#dc2626"/>
+  <text x="622" y="222" text-anchor="middle" font-size="11.5" font-weight="600" fill="#dc2626">x̄</text>
+
+  <!-- Tail arrow -->
+  <line x1="656" y1="158" x2="712" y2="158" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-slate)"/>
+  <text x="684" y="150" text-anchor="middle" font-size="11" fill="#475569">Langer Tail</text>
+
+  <!-- Summary order -->
+  <text x="626" y="252" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Modus &lt; Median &lt; x̄</text>
+</svg>
